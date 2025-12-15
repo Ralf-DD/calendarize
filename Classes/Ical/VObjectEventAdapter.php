@@ -58,7 +58,7 @@ class VObjectEventAdapter implements ICalEvent
             return null;
         }
 
-        return $this->event->SUMMARY->getValue();
+        return 'BELEGT';
     }
 
     /**
@@ -70,7 +70,7 @@ class VObjectEventAdapter implements ICalEvent
             return null;
         }
 
-        return $this->event->DESCRIPTION->getValue();
+        return null;
     }
 
     /**
